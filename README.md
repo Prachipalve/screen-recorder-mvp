@@ -1,7 +1,7 @@
 # Screen Recorder MVP 
 
 
-A Full Stack MVP built using Next.js (App Router) + TypeScript that allows users to record screen + microphone directly in the browser, trim the video, upload it to mocked storage, generate a shareable link, and track analytics including a watch heatmap.
+A Full Stack MVP built using Next.js (App Router) + TypeScript that allows users to record **screen + microphone** directly in the browser, trim the video, upload it to mocked storage, generate a shareable link, and track analytics including a watch heatmap.
 
 
 ---
